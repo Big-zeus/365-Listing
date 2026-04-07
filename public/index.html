@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#4f46e5" />
+  <title>365 Listing</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>365 Listing</h1>
+
+    <div id="landing" class="view">
+      <button id="browseBtn" class="primary">Browse Businesses</button>
+      <button id="listBtn" class="secondary">List Your Business</button>
+      <button id="adminBtn" class="link">Admin Login</button>
+    </div>
+
+    <div id="auth" class="view hidden">
+      <h2 id="authTitle">Sign Up</h2>
+      <select id="roleSelect">
+        <option value="business">Business User</option>
+        <option value="admin">Admin</option>
+      </select>
+
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" id="email" required />
+      </div>
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" id="password" required />
+      </div>
+
+      <div id="businessExtra" class="hidden">
+        <div class="form-group">
+          <label>Business Name</label>
+          <input type="text" id="businessName" />
+        </div>
+        <div class="form-group">
+          <label>Description</label>
+          <textarea id="businessDescription"></textarea>
+        </div>
+        <div class="form-group">
+          <label>External Link</label>
+          <input type="url" id="externalLink" />
+        </div>
+        <div class="form-group">
+          <label>Category</label>
+          <select id="category">
+            <option value="">Select a category</option>
+            <option value="Retail">Retail</option>
+            <option value="Fashion">Fashion</option>
+            <option value="Food & Beverage">Food & Beverage</option>
+            <option value="Automobiles">Automobiles</option>
+            <option value="Services">Services</option>
+            <option value="Technology">Technology</option>
+            <option value="Healthcare">Healthcare</option>
+            <option value="Health and Fitness">Health and Fitness</option>
+            <option value="Education">Education</option>
+            <option value="Entertainment">Entertainment</option>
+            <option value="Deodorants">Deodorants</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Theme</label>
+          <select id="theme">
+            <option value="premium-dark">🎨 Premium Dark</option>
+            <option value="clean-blue">🎨 Clean Blue</option>
+            <option value="fresh-green">🎨 Fresh Green</option>
+            <option value="dark-premium-blue">🎨 Dark Premium Blue</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Profile Picture (optional)</label>
+          <input type="file" id="profileImage" accept="image/*" />
+          <div id="imagePreview" class="image-preview hidden">
+            <img id="previewImg" src="" alt="Preview" />
+            <button type="button" id="removeImage" class="link">Remove</button>
+          </div>
+        </div>
+      </div>
+
+      <button id="submitAuth" class="primary">Sign Up</button>
+      <button id="switchAuth" class="link">Already have an account? Log In</button>
+      <button id="backFromAuth" class="link">Back</button>
+      <div id="authMessage" class="message"></div>
+    </div>
+
+    <div id="browse" class="view hidden">
+      <h2>Browse Businesses</h2>
+      <div class="search-section">
+        <div class="form-group">
+          <label for="categoryFilter">Filter by Category:</label>
+          <select id="categoryFilter">
+            <option value="">All Categories</option>
+            <option value="Retail">Retail</option>
+            <option value="Fashion">Fashion</option>
+            <option value="Food & Beverage">Food & Beverage</option>
+            <option value="Automobiles">Automobiles</option>
+            <option value="Services">Services</option>
+            <option value="Technology">Technology</option>
+            <option value="Healthcare">Healthcare</option>
+            <option value="Health and Fitness">Health and Fitness</option>
+            <option value="Education">Education</option>
+            <option value="Entertainment">Entertainment</option>
+            <option value="Deodorants">Deodorants</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="locationSearch">Your location</label>
+          <input type="text" id="locationSearch" placeholder="Enter city, region, or area" />
+        </div>
+        <button id="searchBtn" class="primary">Search</button>
+        <button id="findNearbyBtn" class="secondary">Find Nearby</button>
+      </div>
+      <div id="currentLocationText" class="location-text"></div>
+      <div id="browseMessage" class="message"></div>
+      <div id="businessList" class="grid"></div>
+      <button id="goHomeFromBrowse" class="link">Back to Home</button>
+    </div>
+
+    <div id="dashboard" class="view hidden">
+      <h2>Business Dashboard</h2>
+      <div id="profileSection" class="card">
+        <h3>Create / Update Listing</h3>
+        <div class="form-group">
+          <label>Business Name</label>
+          <input type="text" id="bizName" />
+        </div>
+        <div class="form-group">
+          <label>Description</label>
+          <textarea id="bizDesc"></textarea>
+        </div>
+        <div class="form-group">
+          <label>External Link</label>
+          <input type="url" id="bizLink" />
+        </div>
+        <div class="form-group">
+          <label>Category</label>
+          <select id="bizCategory">
+            <option value="">Select a category</option>
+            <option value="Retail">Retail</option>
+            <option value="Fashion">Fashion</option>
+            <option value="Food & Beverage">Food & Beverage</option>
+            <option value="Automobiles">Automobiles</option>
+            <option value="Services">Services</option>
+            <option value="Technology">Technology</option>
+            <option value="Healthcare">Healthcare</option>
+            <option value="Health and Fitness">Health and Fitness</option>
+            <option value="Education">Education</option>
+            <option value="Entertainment">Entertainment</option>
+            <option value="Deodorants">Deodorants</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Theme</label>
+          <select id="bizTheme">
+            <option value="premium-dark">🎨 Premium Dark</option>
+            <option value="clean-blue">🎨 Clean Blue</option>
+            <option value="fresh-green">🎨 Fresh Green</option>
+            <option value="dark-premium-blue">🎨 Dark Premium Blue</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Location</label>
+          <input type="text" id="bizLocation" placeholder="e.g. Ikeja, Lagos" />
+        </div>
+        <div class="form-group">
+          <label>Available now?</label>
+          <select id="bizAvailable">
+            <option value="true">Yes</option>
+            <option value="false">No</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Profile Picture (optional)</label>
+          <input type="file" id="bizImage" accept="image/*" />
+          <div id="bizImagePreview" class="image-preview hidden">
+            <img id="bizPreviewImg" src="" alt="Preview" />
+            <button type="button" id="bizRemoveImage" class="link">Remove</button>
+          </div>
+        </div>
+        <button id="saveListing" class="primary">Save Business</button>
+        <div id="dashboardMessage" class="message"></div>
+      </div>
+      <h3>Your Listings</h3>
+      <div id="ownedListings" class="grid"></div>
+      <button id="logoutBtn" class="secondary">Log Out</button>
+      <button id="goHomeFromDash" class="link">Back to Home</button>
+    </div>
+
+    <div id="admin" class="view hidden">
+      <h2>Admin Dashboard</h2>
+      <div class="stats-section">
+        <div class="stat-card">
+          <div class="stat-number" id="adminTotalUsers">0</div>
+          <div class="stat-label">Total Users</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" id="adminTotalBusinesses">0</div>
+          <div class="stat-label">Business Listings</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" id="adminBusinessUsers">0</div>
+          <div class="stat-label">Business Owners</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" id="adminAudienceUsers">0</div>
+          <div class="stat-label">Audience Users</div>
+        </div>
+      </div>
+      <div class="admin-actions">
+        <button id="refreshStats" class="primary">Refresh Statistics</button>
+        <button id="logoutAdminBtn" class="secondary">Log Out</button>
+        <button id="goHomeFromAdmin" class="link">Back to Home</button>
+      </div>
+    </div>
+
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

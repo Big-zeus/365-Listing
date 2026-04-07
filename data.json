@@ -1,0 +1,267 @@
+{
+  "users": [
+    {
+      "id": "1774996080150",
+      "email": "vikkyjones170@gmail.com",
+      "password": "flamboyant135",
+      "role": "business",
+      "createdAt": "2026-03-31T22:28:00.150Z"
+    },
+    {
+      "id": "1774997751755",
+      "email": "vikkyjo170@gmail.com",
+      "password": "flamboyant135",
+      "role": "business",
+      "createdAt": "2026-03-31T22:55:51.755Z"
+    },
+    {
+      "id": "1775570324102",
+      "email": "celestialbeing651@gmail.com",
+      "password": "flamboyant135",
+      "role": "business",
+      "createdAt": "2026-04-07T13:58:44.102Z"
+    },
+    {
+      "id": "1775578780742",
+      "email": "victornnanna333@gmail.com",
+      "password": "flamboyant135",
+      "role": "admin",
+      "createdAt": "2026-04-07T16:19:40.742Z"
+    }
+  ],
+  "businesses": [
+    {
+      "id": "17749962228688702",
+      "ownerId": "1774996080150",
+      "name": "Vibez Apparel",
+      "description": "We specialize in males wear. Everything fashion at your comfort. Backdoor to your closet",
+      "externalLink": "https://www.tiktok.com/@vibez_apparel?_r=1&_t=ZS-959wKn7Z7um",
+      "category": "Fashion",
+      "theme": "dark-premium-blue",
+      "createdAt": "2026-03-31T22:30:22.868Z",
+      "profileImage": "/uploads/1775225382129-711171694.jpg"
+    },
+    {
+      "id": "17755703241026389",
+      "ownerId": "1775570324102",
+      "name": "Scent by BEE",
+      "description": "We sell quality perfume and other fragrance",
+      "externalLink": "https://www.tiktok.com/@call_m3_zeus?_r=1&_t=ZS-95LESIPyEtR",
+      "category": "Fashion",
+      "theme": "fresh-green",
+      "location": "Surulere aguda lagos",
+      "available": true,
+      "reviews": [
+        {
+          "id": "17755733284753203",
+          "reviewerId": null,
+          "reviewerEmail": "Guest",
+          "rating": 3,
+          "comment": "fast and good",
+          "createdAt": "2026-04-07T14:48:48.475Z"
+        },
+        {
+          "id": "17755733628812836",
+          "reviewerId": null,
+          "reviewerEmail": "Guest",
+          "rating": 1,
+          "comment": "reliable",
+          "createdAt": "2026-04-07T14:49:22.881Z"
+        }
+      ],
+      "createdAt": "2026-04-07T13:58:44.102Z"
+    }
+  ],
+  "sessions": {
+    "wak1jg28w6smnf6u4uu": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T22:28:00.150Z"
+    },
+    "mlvjsd1gyy8mnf7o1or": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T22:51:15.723Z"
+    },
+    "kyfxym0l4nmnf7tyob": {
+      "userId": "1774997751755",
+      "role": "business",
+      "createdAt": "2026-03-31T22:55:51.755Z"
+    },
+    "kptnid51r2mnf80ofs": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T23:01:05.080Z"
+    },
+    "yp1f48fm4hemnf8p9ov": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T23:20:12.367Z"
+    },
+    "iwstrmgxoqqmnf8pbex": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T23:20:14.601Z"
+    },
+    "4uuh8qe1t5lmnf8perv": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T23:20:18.955Z"
+    },
+    "0x8zbttx8yqjmnf8pgzq": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T23:20:21.830Z"
+    },
+    "msl8s8ud0kmnf8phny": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T23:20:22.702Z"
+    },
+    "57tau14j0ofmnf8phty": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T23:20:22.919Z"
+    },
+    "72ky9romdjfmnf8ps5p": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T23:20:36.301Z"
+    },
+    "essnaup0ybumnf8psy4": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T23:20:37.324Z"
+    },
+    "lxurpipkhcemnf8pt47": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T23:20:37.543Z"
+    },
+    "zgfdsp42lcjmnf8ptp6": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T23:20:38.298Z"
+    },
+    "i3mqomgrgg7mnf8ptv2": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T23:20:38.510Z"
+    },
+    "2sudajsal0umnf8puua": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T23:20:39.778Z"
+    },
+    "raojvlggwrmnf8pv2p": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T23:20:40.081Z"
+    },
+    "gd5ppwd9i8mnf8pv92": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T23:20:40.310Z"
+    },
+    "66hgc2s4slimnf8q2h6": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T23:20:49.674Z"
+    },
+    "jatc758i1ymnf8q35r": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T23:20:50.559Z"
+    },
+    "qtzy8zi8d4rmnf8q577": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T23:20:53.203Z"
+    },
+    "6l1v4i2lqximnf8q5da": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T23:20:53.422Z"
+    },
+    "62mrdqrlrjmmnf93h1t": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T23:31:15.089Z"
+    },
+    "l6zia60m8dgmnf93iqv": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T23:31:17.287Z"
+    },
+    "5w4t74besgnmnf93mw8": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T23:31:22.664Z"
+    },
+    "0f1ycq2f0v9umnf93nah": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T23:31:23.177Z"
+    },
+    "fkiysiz9fpfmnf93ngl": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T23:31:23.397Z"
+    },
+    "454qofb0pp8mnf93nuq": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T23:31:23.906Z"
+    },
+    "yfvhnyqosjmnf93o0i": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-03-31T23:31:24.114Z"
+    },
+    "no59e4vt9r8mniz4umy": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-04-03T14:03:27.898Z"
+    },
+    "kwj7gr0xgrmnizb1x2": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-04-03T14:08:17.270Z"
+    },
+    "w5md9gfhqikmnizc8ao": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-04-03T14:09:12.192Z"
+    },
+    "i9xvge4m7vqmnj411cr": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-04-03T16:20:28.059Z"
+    },
+    "jh6z3fkqnobmnj47sk8": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-04-03T16:25:43.256Z"
+    },
+    "yz8oun0mpmmnj5gotq": {
+      "userId": "1774996080150",
+      "role": "business",
+      "createdAt": "2026-04-03T17:00:37.934Z"
+    },
+    "tauouetwozmnooq6br": {
+      "userId": "1775570324102",
+      "role": "business",
+      "createdAt": "2026-04-07T13:58:44.103Z"
+    },
+    "hoipmow8w3fmnop6jcv": {
+      "userId": "1775570324102",
+      "role": "business",
+      "createdAt": "2026-04-07T14:11:27.487Z"
+    },
+    "syx74btdvnlmnotrfie": {
+      "userId": "1775578780742",
+      "role": "admin",
+      "createdAt": "2026-04-07T16:19:40.742Z"
+    }
+  }
+}
